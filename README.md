@@ -22,7 +22,7 @@ delivery needs them (see below).
 | Variable | Purpose |
 | --- | --- |
 | `RESEND_API_KEY` | Resend API key for lead notification emails |
-| `NOTIFY_EMAIL_TO` | Comma-separated recipients (e.g. `lucas@certik.com,joe@certik.com`) |
+| `NOTIFY_EMAIL_TO` | Comma-separated recipients (e.g. `lucas.ceccon@certik.com`) |
 | `NOTIFY_EMAIL_FROM` | Verified Resend sender, e.g. `CertiK Partner Intake <intake@yourdomain.com>` |
 | `SUPABASE_URL` | Supabase project URL |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase service-role key (server-only — never `NEXT_PUBLIC_`) |
@@ -105,7 +105,7 @@ changes needed. The marquee renders all logos at a consistent 26px height.
 | `public/logos/gs.svg` | Official Gofaizen & Sherle white logo |
 | `public/logos/clients/*.svg` | 36 client logos (filenames match `config/clients.ts`) |
 | `public/logos/investors/*.svg` | 12 investor logos (filenames match `config/investors.ts`) |
-| `public/photos/lucas.svg`, `public/photos/joe.svg` | Team photos (any raster format works — update paths in `config/contacts.ts` if you change extensions) |
+| `public/photos/lucas.svg` | Team photo (any raster format works — update paths in `config/contacts.ts` if you change extensions) |
 
 ## TODO — assets & content still needed from you
 
@@ -114,9 +114,8 @@ changes needed. The marquee renders all logos at a consistent 26px height.
 - [ ] G&S white logo → `public/logos/gs.svg`
 - [ ] All 36 client marquee logos → `public/logos/clients/` (binance, tether, okx, apple, samsung, ripple, crypto-com, pancakeswap, cardano, fireblocks, aptos, ton, gala, the-sandbox, ethereum, wemix, bitget, trust-wallet, paxos, pepe, hedera, ondo, frax, ant-group, sei, aethir, peaq, bitcoin-com, wormhole, 1inch, venus, blofin, floki, walletconnect, sui, kaia)
 - [ ] 12 investor logos → `public/logos/investors/`
-- [ ] Photos of Lucas and Joe → save as `public/photos/lucas.jpg` and
-      `public/photos/joe.jpg` (the cards fall back to placeholder avatars
-      until these files exist)
+- [x] Photo of Lucas → `public/photos/lucas.jpg` (the card falls back to a
+      placeholder avatar if the file is missing)
 
 **Content placeholders (search the repo for `[` brackets):**
 - [ ] Confirm the `[48h]` response-time promise → `content/site.ts` + `config/benefits.ts`

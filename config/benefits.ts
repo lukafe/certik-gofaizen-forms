@@ -34,9 +34,9 @@ export const benefits: Benefit[] = [
       "Once your audit is complete, your project is listed on Skynet, CertiK's security intelligence platform — 21,000+ projects monitored and 1.8M monthly users checking who's audited.",
   },
   {
-    title: "Dedicated points of contact",
+    title: "Dedicated point of contact",
     description:
-      "A direct line to Lucas and Joe at CertiK throughout your engagement — no ticket queues, just answers.",
+      "A direct line to Lucas at CertiK throughout your engagement — no ticket queues, just answers.",
   },
 ];
 

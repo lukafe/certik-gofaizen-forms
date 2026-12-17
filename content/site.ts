@@ -91,7 +91,7 @@ export const site = {
     submitLabel: "Submit Request",
     submittingLabel: "Submitting…",
     successTitle: "Thanks — your request is in.",
-    successBody: "Lucas or Joe will reach out within [48h].",
+    successBody: "Lucas will reach out within [48h].",
     errorGeneric:
       "Something went wrong submitting the form. Your answers are still here — please try again.",
     consentLabel:

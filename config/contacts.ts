@@ -24,15 +24,4 @@ export const contacts: Contact[] = [
     fallbackPhoto: "/photos/lucas.svg",
     bookCall: "https://calendar.app.google/Z2ZzuczftQtT4hsE6",
   },
-  {
-    name: "Joe Suzuki",
-    title: "Business Development Manager",
-    company: "CertiK",
-    email: "joe.suzuki@certik.com",
-    telegram: "@josukisuki",
-    linkedin: "https://www.linkedin.com/in/joe-suzuki-5a0851243/",
-    photo: "/photos/joe.jpg",
-    fallbackPhoto: "/photos/joe.svg",
-    bookCall: "https://calendar.app.google/F9yqhVf8KrAMwEry5",
-  },
 ];

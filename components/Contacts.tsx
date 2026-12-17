@@ -55,9 +55,12 @@ export function Contacts() {
           <p className="mt-5 text-fg-muted">{copy.subtitle}</p>
         </div>
 
-        <div className="mx-auto mt-14 grid max-w-3xl gap-6 sm:grid-cols-2">
+        <div className="mx-auto mt-14 flex max-w-3xl flex-wrap justify-center gap-6">
           {contacts.map((person) => (
-            <div key={person.name} className="card flex flex-col p-8">
+            <div
+              key={person.name}
+              className="card flex w-full max-w-sm flex-col p-8"
+            >
               <ContactPhoto person={person} />
               <h3 className="mt-5 text-lg font-semibold text-fg">
                 {person.name}
